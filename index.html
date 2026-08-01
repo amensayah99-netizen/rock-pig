@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>rock pig ⚡ The Ultimate Hybrid Experience</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header>
+        <div class="logo">⚡ ROCK PIG</div>
+        <ul class="nav-links">
+            <li><a class="nav-link active" onclick="switchTab('overview')">Overview</a></li>
+            <li><a class="nav-link" onclick="switchTab('hyrax')">Rock Hyrax</a></li>
+            <li><a class="nav-link" onclick="switchTab('metal')">Rockstar Pig</a></li>
+            <li><a class="nav-link" onclick="switchTab('synth')">Soundboard</a></li>
+        </ul>
+    </header>
+
+    <div class="container">
+        
+        <!-- Tab 1: Overview / Hero -->
+        <div id="tab-overview" class="tab-content active">
+            <section class="hero">
+                <div>
+                    <span class="hero-tag">Nature Meets Heavy Metal</span>
+                    <h1 class="hero-title">Meet The <span>Rock Pig</span></h1>
+                    <p class="hero-desc">Whether scaling vertical granite cliffs in Africa or shredding power chords on stage, the Rock Pig represents pure resilience, evolutionary wonder, and loud energy.</p>
+                    <div class="cta-group">
+                        <button class="btn btn-primary" onclick="switchTab('synth')">⚡ Launch Soundboard</button>
+                        <button class="btn btn-secondary" onclick="switchTab('hyrax')">🐾 Explore Biology</button>
+                    </div>
+                </div>
+                <div class="hero-graphic">
+                    <div class="hero-avatar">🦔⚡</div>
+                    <h2>Procavia Capensis</h2>
+                    <p style="color: var(--text-secondary); font-size: 0.9rem; margin-top: 0.5rem;">"Small creature, massive attitude."</p>
+                </div>
+            </section>
+
+            <div class="stats-bar">
+                <div class="stat-item">
+                    <div class="stat-val">60M+</div>
+                    <div class="stat-lbl">Years of Evolution</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-val">🐘</div>
+                    <div class="stat-lbl">Elephant Cousin</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-val">100%</div>
+                    <div class="stat-lbl">Rock Grip Strength</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-val">120 dB</div>
+                    <div class="stat-lbl">Heavy Metal Attitude</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tab 2: Wild Rock Pig (Hyrax) -->
+        <div id="tab-hyrax" class="tab-content">
+            <h2 style="font-size: 2rem; margin-bottom: 0.5rem;">The Wild Rock Pig: Rock Hyrax</h2>
+            <p style="color: var(--text-secondary);">The real-life creature often referred to as the "rock pig" in various regions.</p>
+
+            <div class="grid">
+                <div class="card">
+                    <div class="card-icon">🐘</div>
+                    <h3>Elephant Relative</h3>
+                    <p>Despite looking like an oversized guinea pig, DNA and skeletal structure prove its closest living relatives are elephants and manatees!</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🐾</div>
+                    <h3>Suction-Cup Paws</h3>
+                    <p>Their soft, moist rubbery footpads use unique muscle contractions to act like suction cups, allowing them to scale sheer rock cliffs with ease.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">☀️</div>
+                    <h3>Sun Basking Culture</h3>
+                    <p>Because they have difficulty controlling their body temperature, rock hyraxes spend hours every morning huddled together on sunny boulders.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tab 3: Rockstar Heavy Metal Pig -->
+        <div id="tab-metal" class="tab-content">
+            <h2 style="font-size: 2rem; margin-bottom: 0.5rem;">The Heavy Metal Legend</h2>
+            <p style="color: var(--text-secondary);">Unapologetic power chords, leather boots, and unmatched stage presence.</p>
+
+            <div class="grid">
+                <div class="card">
+                    <div class="card-icon">🎸</div>
+                    <h3>Heavy Distortion</h3>
+                    <p>Rock Pig tone comes from high-output pickups and turned-up tube amplifiers. No subtle acoustic strums here.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🎤</div>
+                    <h3>Squeal & Roar</h3>
+                    <p>Combining ultrasonic squeals with deep gut-wrenching bass roars that shatter concert venue glass.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">👑</div>
+                    <h3>Rockstar Persona</h3>
+                    <p>Famous for headbanging, stubborn resilience, and refusing to leave the stage until 3 AM.</p>
+                </div>
+            </div>
+
+            <!-- Name Generator -->
+            <div class="generator-box">
+                <h3>⚡ Stage Name Generator</h3>
+                <p style="color: var(--text-secondary); font-size: 0.9rem;">Generate your heavy metal Rock Pig alter-ego</p>
+                <div class="gen-result" id="stageName">Tusk Shredder</div>
+                <button class="btn btn-primary" onclick="generateName()">Generate New Name</button>
+            </div>
+        </div>
+
+        <!-- Tab 4: Interactive Soundboard -->
+        <div id="tab-synth" class="tab-content">
+            <div class="soundboard">
+                <h2>⚡ Interactive Rock Pig Synthesizer</h2>
+                <p style="color: var(--text-secondary);">Click pads below to generate real-time Web Audio API sound effects!</p>
+
+                <div class="pad-grid">
+                    <button class="pad-btn" onclick="playSound('riff')">
+                        <span>🎸</span>
+                        Heavy Riff
+                    </button>
+                    <button class="pad-btn" onclick="playSound('squeal')">
+                        <span>🐷</span>
+                        Rock Squeal
+                    </button>
+                    <button class="pad-btn" onclick="playSound('bass')">
+                        <span>🥁</span>
+                        Thunder Bass
+                    </button>
+                    <button class="pad-btn" onclick="playSound('power')">
+                        <span>⚡</span>
+                        Power Chord
+                    </button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 rock pig • Powered by Web Audio API & Modern HTML5</p>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>
